@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMIÈRE | Fine Dining & Gastronomy</title>
+    <meta name="description"
+        content="Experience the pinnacle of culinary excellence at Lumière. Award-winning fine dining in the heart of the city.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header id="main-header">
+        <nav class="container">
+            <div class="logo">LUMIÈRE</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#reservation" class="btn-primary">Book a Table</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content container">
+                <span class="subtitle">Artistry On A Plate</span>
+                <h1>Elevating the Essence of Gastronomy</h1>
+                <p>Join us for an unforgettable culinary journey where tradition meets modern innovation.</p>
+                <div class="hero-btns">
+                    <a href="#menu" class="btn-outline">View Menu</a>
+                    <a href="#reservation" class="btn-filled">Reservations</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="container">
+            <div class="section-header">
+                <span class="label">Our Selection</span>
+                <h2>Signature Dishes</h2>
+                <a href="#" class="btn-outline" style="margin-top: 2rem;">Download Full Menu (PDF)</a>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-item card">
+                    <div class="item-img" id="img-dish-1"></div>
+                    <div class="item-info">
+                        <h3>Wagyu Beef Rossini</h3>
+                        <p>Truffle-infused jus, foie gras, and gold-leaf garnish.</p>
+                        <span class="price">$58</span>
+                    </div>
+                </div>
+                <div class="menu-item card">
+                    <div class="item-img" id="img-dish-2"></div>
+                    <div class="item-info">
+                        <h3>Midnight Scallops</h3>
+                        <p>Pan-seared scallops with squid ink risotto and foam.</p>
+                        <span class="price">$42</span>
+                    </div>
+                </div>
+                <div class="menu-item card">
+                    <div class="item-img" id="img-dish-3"></div>
+                    <div class="item-info">
+                        <h3>Saffron Lobster</h3>
+                        <p>Atlantic lobster tail with saffron butter and asparagus.</p>
+                        <span class="price">$64</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container about-wrapper">
+                <div class="about-text">
+                    <span class="label">Our Story</span>
+                    <h2>A Legacy of Taste</h2>
+                    <p>Founded on the principles of purity and precision, Lumière has been a beacon of fine dining for
+                        over a decade. Our chefs source only the finest seasonal ingredients to create a menu that
+                        celebrates the cycle of nature.</p>
+                    <a href="#" class="btn-text">Read More About Us &rarr;</a>
+                </div>
+                <div class="about-image"></div>
+            </div>
+        </section>
+
+        <section id="reservation">
+            <div class="container res-container">
+                <div class="res-card card">
+                    <h2>Secure Your Experience</h2>
+                    <p>Limited tables available daily. We recommend booking 48 hours in advance.</p>
+                    <form id="res-form">
+                        <div class="form-row">
+                            <input type="text" placeholder="Full Name" required>
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-row">
+                            <input type="date" required>
+                            <select>
+                                <option>2 Persons</option>
+                                <option>4 Persons</option>
+                                <option>6+ Persons</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-filled wide">Confirm Reservation</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <section id="location">
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.991625693414!2d2.292292615674393!3d48.8583736081816!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2sEiffel%20Tower!5e0!3m2!1sen!2sfr!4v1647891234567!5m2!1sen!2sfr"
+                    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="logo">LUMIÈRE</div>
+                <p>Crafting moments that linger on the palate and in the heart.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>123 Culinary Ave, Paris, France</p>
+                <p>+33 1 23 45 67 89</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lumière Gastronomy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
